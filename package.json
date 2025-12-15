@@ -1,0 +1,46 @@
+{
+  "name": "discobase-core",
+  "version": "3.8.4",
+  "description": "A powerful, production-ready Discord bot framework built on Discord.js v14",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "framework",
+    "discord.js",
+    "discobase",
+    "handler",
+    "discord bot",
+    "command handler",
+    "event handler"
+  ],
+  "author": "Ethical Programmer",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ethical-programmer/discobase-core.git"
+  },
+  "peerDependencies": {
+    "discord.js": "^14.21.0"
+  },
+  "dependencies": {
+    "@clack/prompts": "^0.7.0",
+    "axios": "^1.11.0",
+    "chalk": "^4.1.2",
+    "chokidar": "^4.0.3",
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "figlet": "^1.8.2",
+    "fs-extra": "^10.1.0",
+    "gradient-string": "^3.0.0",
+    "micromatch": "^4.0.8",
+    "mongoose": "^8.16.5",
+    "set-interval-async": "^3.0.3"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
