@@ -1,7 +1,8 @@
 {
   "name": "discobase-core",
-  "version": "3.8.4",
+  "version": "1.0.0",
   "description": "A powerful, production-ready Discord bot framework built on Discord.js v14",
+  "homepage": "https://discobase.site",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -22,6 +23,9 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/ethical-programmer/discobase-core.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ethical-programmer/discobase-core/issues"
   },
   "peerDependencies": {
     "discord.js": "^14.21.0"
