@@ -1,6 +1,6 @@
 {
   "name": "discobase-core",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "A powerful, production-ready Discord bot framework built on Discord.js v14",
   "homepage": "https://discobase.site",
   "main": "index.js",

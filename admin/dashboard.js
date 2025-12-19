@@ -85,7 +85,14 @@ module.exports = function (discordClient) {
                 const config = loadConfig();
                 if (config.database && config.database.mongodbUrl) {
                     try {
-                        const mongoose = require('mongoose');
+                        let mongoose;
+                        try {
+                            // Use the parent project's mongoose if available
+                            mongoose = require.main.require('mongoose');
+                        } catch {
+                            // Fallback (should only happen if running standalone, not as a package)
+                            mongoose = require('mongoose');
+                        }
 
                         // Check mongoose connection state
                         switch (mongoose.connection.readyState) {
@@ -454,7 +461,7 @@ module.exports = function (discordClient) {
             const commandType = req.query.type || 'slash'; // Default to slash commands
 
             // Check if stats are enabled
-            
+
             const discobasePath = path.join(projectRoot, 'discobase.json');
             if (!fs.existsSync(discobasePath)) {
                 return res.status(404).json({ error: 'Configuration not found' });
@@ -466,7 +473,14 @@ module.exports = function (discordClient) {
             }
 
             // Check if MongoDB is connected
-            const mongoose = require('mongoose');
+            let mongoose;
+            try {
+                // Use the parent project's mongoose if available
+                mongoose = require.main.require('mongoose');
+            } catch {
+                // Fallback (should only happen if running standalone, not as a package)
+                mongoose = require('mongoose');
+            }
             if (!mongoose.connection || mongoose.connection.readyState !== 1) {
                 return res.status(503).json({ error: 'Database not connected' });
             }
